@@ -1,0 +1,78 @@
+CORE TECHNOLOGY STACK
+# -----------------------
+pandas>=1.5.0,<2.1.0             # Data manipulation and analysis
+numpy>=1.21.0,<1.25.0            # Numerical computing
+scikit-learn>=1.2.0,<1.4.0       # Core machine learning algorithms
+scipy>=1.9.0,<1.12.0             # Scientific computing and statistical functions
+matplotlib>=3.6.0                # Data visualization
+seaborn>=0.12.0                  # Statistical visualization
+
+# LEVEL 1: ASSUMPTION-SPECIFIC VALIDATION ALGORITHMS
+# ==================================================
+
+# Entity Resolution & Fuzzy Matching 
+# -----------------------------------------------
+recordlinkage>=0.14              # Record linkage and deduplication
+fuzzywuzzy>=0.18.0               # Fuzzy string matching
+jellyfish>=0.1.7                 # String similarity algorithms (Jaro-Winkler, Levenshtein)
+dedupe>=1.6.9                    # Machine learning deduplication
+python-levenshtein>=0.21.0       # Fast Levenshtein distance calculations
+
+# Geospatial Analytics
+# --------------------------------------------------
+geopandas>=0.13.0                # Geospatial data processing
+shapely>=2.0.0                   # Geometric operations
+geopy>=2.3.0                     # Geocoding and distance calculations
+maxminddb>=2.2.0                 # IP geolocation database access
+geohash2>=1.1                    # Geospatial hashing for clustering
+
+# Time Series & Temporal Analysis 
+# ----------------------------------------
+statsmodels>=0.14.0              # Statistical modeling and time series analysis
+pytz>=2023.3                     # Timezone handling and conversions
+holidays>=4.2                    # Holiday calendar data for business hours analysis
+
+# Graph Analytics & Network Analysis 
+# -----------------------------------------------
+networkx>=3.1                    # Graph analysis and network algorithms
+dgl>=1.1.0                       # Deep Graph Library for graph neural networks
+torch-geometric>=2.3.0           # PyTorch extension for graph neural networks
+python-louvain>=0.16             # Community detection algorithms
+
+
+# Device Fingerprinting & Hashing 
+# ----------------------------------------
+datasketch>=1.5.0                # Locality-sensitive hashing and MinHash
+xxhash>=3.0.0                    # Fast hashing algorithms
+
+
+# LEVEL 2: ENSEMBLE MACHINE LEARNING MODELS
+# =========================================
+xgboost>=2.0.0                   # Gradient boosting classifier (primary model)
+lightgbm>=4.0.0                  # Gradient boosting alternative
+catboost>=1.2.0                  # Gradient boosting alternative
+torch>=2.0.0                     # PyTorch for neural networks
+tensorflow>=2.13.0               # TensorFlow for deep learning
+keras>=2.13.0                    # High-level neural network API
+imbalanced-learn>=0.11.0         # Handle imbalanced datasets (SMOTE, etc.)
+optuna>=3.4.0                    # Hyperparameter optimization
+hyperopt>=0.2.7					 # Hyperparameter optimization					
+shap>=0.43.0                     # Model interpretability and explainability
+
+
+# DATA ENRICHMENT 
+# ==================================
+xmltodict>=0.13.0                # XML parsing for data feeds
+beautifulsoup4>=4.12.0           # Parsing
+lxml>=4.9.0                      # XML/HTML processing
+openpyxl>=3.1.0                  # Excel file handling
+pycountry>=22.2.0                # Country and language data
+python-dateutil>=2.8.2          # Extended date parsing capabilities
+category-encoders>=2.5.0		# Feature engineering and processing
+feature-engine>=1.5.0  			# Feature engineering and processing
+
+
+# DEVELOPMENT & TESTING
+# =====================
+jupyter>=1.0.0                   # Jupyter notebooks for development
+ipykernel>=6.25.0                # Jupyter kernel
